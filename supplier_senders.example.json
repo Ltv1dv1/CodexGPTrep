@@ -1,0 +1,5 @@
+{
+  "вода": ["noreply@vodokanal.ru"],
+  "электроэнергия": ["billing@energo.example"],
+  "газ": ["receipt@gaz-service.example"]
+}
